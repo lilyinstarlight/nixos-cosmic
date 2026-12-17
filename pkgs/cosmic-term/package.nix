@@ -14,17 +14,17 @@
 
 rustPlatform.buildRustPackage rec {
   pname = "cosmic-term";
-  version = "1.0.0-alpha.6-unstable-2025-04-08";
+  version = "1.12.0-unstable-2026-12-17";
 
   src = fetchFromGitHub {
     owner = "pop-os";
     repo = "cosmic-term";
-    rev = "ae817d850f1e580b263d143e8500ee215466e8c6";
-    hash = "sha256-aydjGjX2CetdsW7GO9wg22kC4HurGAm45CbIVHdLeLA=";
+    rev = "82c36f04fb0c6f1121947234a0682dab4ee7dd16";
+    hash = "sha256-S7faEGHs90pvKPAM5IgFMTITl2LlOSwr+511C1irVaY=";
   };
 
   useFetchCargoVendor = true;
-  cargoHash = "sha256-Iz6RroBEg4OQq4XQ73U4iQK1g5Di2d0cxq8jm977Kxo=";
+  cargoHash = "sha256-U1LgGekPobZc4YRam12kUAg0GBXVESME377OFk4+gSQ=";
 
   nativeBuildInputs = [
     libcosmicAppHook
