@@ -16,17 +16,17 @@
 
 rustPlatform.buildRustPackage rec {
   pname = "cosmic-greeter";
-  version = "1.0.0-alpha.6-unstable-2025-04-08";
+  version = "1.12.0-unstable-2026-12-22";
 
   src = fetchFromGitHub {
     owner = "pop-os";
     repo = "cosmic-greeter";
-    rev = "2d2543094e04ae3167f71a5986626f03663beb79";
-    hash = "sha256-TdqmtQWGDQSn0SN9VnFzb5SUG9STFZig9czo/ZJdleg=";
+    rev = "55719f95d277c1b2b00aee866dd4aa7ef2fb193e";
+    hash = "sha256-zHgdJWXNsbvtRrj7ujfnC9wUOwNp/i3+6whe2jPM2ok=";
   };
 
   useFetchCargoVendor = true;
-  cargoHash = "sha256-1s1iWKiHaBWAPi6lZoYRvsHlptQqPDhASBMqdT0FdGY=";
+  cargoHash = "sha256-vaDf0SC+Xs13P+GXJ1CpEb8UHQl14sz/rtiw5X1hcPQ=";
 
   nativeBuildInputs = [
     libcosmicAppHook
