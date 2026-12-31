@@ -7,13 +7,13 @@
 
 stdenvNoCC.mkDerivation {
   pname = "cosmic-wallpapers";
-  version = "1.0.0-alpha.6-unstable-2025-04-08";
+  version = "1.12.0-unstable-2026-12-09";
 
   src = fetchFromGitHub {
     owner = "pop-os";
     repo = "cosmic-wallpapers";
-    rev = "189c2c63d31da84ebb161acfd21a503f98a1b4c7";
-    hash = "sha256-XtNmV6fxKFlirXQvxxgAYSQveQs8RCTfcFd8SVdEXtE=";
+    rev = "b68c1ef728573d83c6dec2f5666e24e313a00156";
+    hash = "sha256-k3Xu04SGfpeBChqx3A4VH4fyoVe4mcBhUPFeWHrs+Kw=";
     forceFetchGit = true;
     fetchLFS = true;
   };
