@@ -12,17 +12,17 @@
 
 rustPlatform.buildRustPackage {
   pname = "cosmic-settings-daemon";
-  version = "1.0.0-alpha.6-unstable-2025-03-28";
+  version = "1.12.0-unstable-2026-12-31";
 
   src = fetchFromGitHub {
     owner = "pop-os";
     repo = "cosmic-settings-daemon";
-    rev = "4a64bba4f103a5d4cc5c8d60382f06ef662eca02";
-    hash = "sha256-Md9I5Y1+gCwLMZMsn2Y4tMHQSkewqIlD/HwrKtAXhn4=";
+    rev = "0bef3e164db0f201199ea84846a3009617a1a145";
+    hash = "sha256-ERvJZh4AoJBIfO4sKylr3kai16O0K0sqn5Fzv7r7oGY=";
   };
 
   useFetchCargoVendor = true;
-  cargoHash = "sha256-Dzv1SDeZFIa+LFQQ91lO7RBHldsjDnGf+R12Ln2WZwU=";
+  cargoHash = "sha256-Beb0kfGMIBZQ6ZRqg25xrFoOZuNOm3I0jgpug60mNFg=";
 
   nativeBuildInputs = [ pkg-config ];
   buildInputs = [
